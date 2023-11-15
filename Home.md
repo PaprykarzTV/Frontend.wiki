@@ -7,3 +7,8 @@ Welcome to the Frontend wiki!
 ```javascript
 console.log(zmienna);
 ```
+
+##### Header 5
+
+- [x] Zadanie zaznaczone
+- [ ] Zadanie niezaznaczone
