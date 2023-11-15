@@ -12,3 +12,9 @@ console.log(zmienna);
 
 - [x] Zadanie zaznaczone
 - [ ] Zadanie niezaznaczone
+
+### Header 3
+
+#### Header 4
+
+## Header 2
