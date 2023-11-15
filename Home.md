@@ -1,7 +1,7 @@
 Welcome to the Frontend wiki!
 
 #Header 1
-## dAWDWd
+###Wypisanie zmiennej w konsoli
 ```javascript
-console.log(variable);
+console.log(zmienna);
 ```
